@@ -16,7 +16,3 @@ GRPC has two parts - Server and Client
 5. Now, GRPC client will get data from server, (using the client code)
 
 ![GRPC System Design](https://github.com/avikju/java-grpc/blob/master/grpc.jpg)
-
-A high level design diagram of GRPC system is provided below.
-
-
